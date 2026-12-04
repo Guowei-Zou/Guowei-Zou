@@ -671,3 +671,12 @@ i.fas, i.fab {
     justify-content: center;
     margin-top: 0.75rem;
 }
+
+/* POInfra research map at the top of Publications */
+.poinfra-map{margin:0 0 34px}
+.poinfra-map-title{margin:0 0 14px}
+.poinfra-map-title a{font-weight:700;white-space:nowrap}
+.poinfra-map-title img{height:1.05em;width:auto;vertical-align:-0.15em;margin-right:5px}
+.poinfra-map-frame{position:relative;width:100%;overflow:hidden;border-radius:12px}
+.poinfra-map-frame iframe{position:absolute;top:0;left:0;width:1160px;height:818px;border:0;transform-origin:0 0;background:transparent}
+.poinfra-map-link{position:absolute;inset:0}
