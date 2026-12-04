@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Publications - Guowei Zou</title>
-    <link rel="stylesheet" href="style.css?v=poinfra-map-20261204">
+    <link rel="stylesheet" href="style.css?v=poinfra-mapzoom-20261204">
     <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 
@@ -45,10 +45,11 @@
 
                 <div class="poinfra-map">
                     <p class="poinfra-map-title"><a href="https://poinfra-ai.github.io/" target="_blank" rel="noopener"><img src="assets/poinfra-icon.png" alt="">POInfra</a>: Policy Optimization for Generative Models. My papers are organized in three stages: offline learning, online RL policy optimization and test-time planning.</p>
-                    <div class="poinfra-map-frame">
-                        <iframe src="https://poinfra-ai.github.io/?embed=arch" title="POInfra research map" loading="lazy" scrolling="no" width="1160" height="818"></iframe>
-                        <a class="poinfra-map-link" href="https://poinfra-ai.github.io/#research" target="_blank" rel="noopener" aria-label="Open the POInfra research map"></a>
-                    </div>
+                    <div class="poinfra-map-slot"><div class="poinfra-map-frame">
+                        <iframe src="https://poinfra-ai.github.io/?embed=arch&amp;w=1296" title="POInfra research map" loading="lazy" scrolling="no" width="1296" height="729"></iframe>
+                        <button type="button" class="poinfra-map-hit" aria-label="Enlarge the POInfra research map"></button>
+                    </div></div>
+                    <div class="poinfra-map-backdrop"></div>
                 </div>
 
                 <h3>Papers</h3>
@@ -134,8 +135,12 @@
 
     <script src="script.js?v=publication-lightbox-video"></script>
 <script>
-(function(){const fr=document.querySelector('.poinfra-map-frame');if(!fr)return;const ifr=fr.querySelector('iframe');
-const fit=()=>{const k=fr.clientWidth/1160;ifr.style.transform='scale('+k+')';fr.style.height=(818*k)+'px';};
+(function(){const box=document.querySelector('.poinfra-map');if(!box)return;const slot=box.querySelector('.poinfra-map-slot'),fr=box.querySelector('.poinfra-map-frame'),ifr=fr.querySelector('iframe');
+const fit=()=>{const k=fr.clientWidth/1296;ifr.style.transform='scale('+k+')';fr.style.height=(729*k)+'px';if(!box.classList.contains('zoomed'))slot.style.height=fr.style.height;};
+const toggle=on=>{box.classList.toggle('zoomed',on);fit();};
+box.querySelector('.poinfra-map-hit').addEventListener('click',()=>toggle(!box.classList.contains('zoomed')));
+box.querySelector('.poinfra-map-backdrop').addEventListener('click',()=>toggle(false));
+addEventListener('keydown',e=>{if(e.key==='Escape')toggle(false);});
 addEventListener('resize',fit);fit();})();
 </script>
 </body>
