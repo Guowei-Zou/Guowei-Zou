@@ -5,16 +5,19 @@
 
 <p>
   <a href="https://guowei-zou.github.io/Guowei-Zou/"><img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/profile-buttons/homepage-centered.svg" alt="Homepage" width="140"></a>&nbsp;&nbsp;
-  <a href="https://poinfra-ai.github.io/"><img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/profile-buttons/poinfra-centered.svg" alt="POInfra" width="125"></a>&nbsp;&nbsp;
-  <a href="https://ai4sci-optics.github.io/"><img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/profile-buttons/ai4sci-centered.svg" alt="AI4SCI" width="121"></a>&nbsp;&nbsp;
   <a href="https://scholar.google.com/citations?user=NsvS6l4AAAAJ&amp;hl=en&amp;oi=ao"><img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/profile-buttons/scholar-centered.svg" alt="Google Scholar" width="140"></a>&nbsp;&nbsp;
   <a href="https://x.com/WilliamChou2025"><img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/profile-buttons/x-centered.svg" alt="X" width="67"></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/guowei-zou-2a0b1739a"><img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/profile-buttons/linkedin-centered.svg" alt="LinkedIn" width="140"></a>&nbsp;&nbsp;
   <a href="https://guowei-zou.github.io/Guowei-Zou/assets/guowei-zou-cv.pdf?v=20261205"><img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/profile-buttons/cv-centered.svg" alt="CV" width="90"></a>
 </p>
 
+<p>
+  <strong>Our work on Embodied AI:</strong>&nbsp;&nbsp;<a href="https://poinfra-ai.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/readme-logos/poinfra-dark.png"><img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/readme-logos/poinfra-light.png" alt="POInfra" height="30" align="absmiddle"></picture></a><br><br>
+  <strong>Our work on AI for Science:</strong>&nbsp;&nbsp;<a href="https://ai4sci-optics.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/readme-logos/ai4sci-dark.png"><img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/readme-logos/ai4sci-light.png" alt="AI4SCI" height="30" align="absmiddle"></picture></a>
+</p>
+
 ## About Me
-I am a **third-year PhD student** at **Sun Yat-Sen University**, School of Computer Science and Engineering. Currently, I am a **visiting PhD student** at the **School of Computing, National University of Singapore**. Previously, I worked as a Hardware Engineer at **Huawei Technologies Co., Ltd.** Before that, I received my Master's degree from **Sun Yat-Sen University** (State Key Laboratory of Optoelectronic Materials and Technologies).
+I am a **third-year PhD student** at <img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/readme-logos/sysu.png" alt="" height="18" align="absmiddle"> **Sun Yat-Sen University**, School of Computer Science and Engineering. Currently, I am a **visiting PhD student** at the <img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/readme-logos/nus.png" alt="" height="18" align="absmiddle"> **School of Computing, National University of Singapore**. Previously, I worked as a Hardware Engineer at <img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/readme-logos/huawei.svg" alt="" height="18" align="absmiddle"> **Huawei Technologies Co., Ltd.** Before that, I received my Master's degree from <img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/readme-logos/sysu.png" alt="" height="18" align="absmiddle"> **Sun Yat-Sen University** (State Key Laboratory of Optoelectronic Materials and Technologies).
 
 ## Research Interests
 My research lies at the intersection of **artificial intelligence and robotics**, where I explore how generative modeling and reinforcement learning can be unified to create **embodied agents** capable of real-time decision-making in the physical world. Currently, I am particularly focused on **World Models** and RL-based policy optimization within world models.
