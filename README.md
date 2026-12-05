@@ -5,10 +5,12 @@
 
 <p>
   <a href="https://guowei-zou.github.io/Guowei-Zou/"><img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/profile-buttons/homepage-centered.svg" alt="Homepage" width="140"></a>&nbsp;&nbsp;
+  <a href="https://poinfra-ai.github.io/"><img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/profile-buttons/poinfra-centered.svg" alt="POInfra" width="125"></a>&nbsp;&nbsp;
+  <a href="https://ai4sci-optics.github.io/"><img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/profile-buttons/ai4sci-centered.svg" alt="AI4SCI" width="121"></a>&nbsp;&nbsp;
   <a href="https://scholar.google.com/citations?user=NsvS6l4AAAAJ&amp;hl=en&amp;oi=ao"><img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/profile-buttons/scholar-centered.svg" alt="Google Scholar" width="140"></a>&nbsp;&nbsp;
   <a href="https://x.com/WilliamChou2025"><img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/profile-buttons/x-centered.svg" alt="X" width="67"></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/guowei-zou-2a0b1739a"><img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/profile-buttons/linkedin-centered.svg" alt="LinkedIn" width="140"></a>&nbsp;&nbsp;
-  <a href="https://guowei-zou.github.io/Guowei-Zou/assets/guowei-zou-cv.pdf"><img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/profile-buttons/cv-centered.svg" alt="CV" width="90"></a>
+  <a href="https://guowei-zou.github.io/Guowei-Zou/assets/guowei-zou-cv.pdf?v=20261205"><img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/profile-buttons/cv-centered.svg" alt="CV" width="90"></a>
 </p>
 
 ## About Me
@@ -16,6 +18,10 @@ I am a **third-year PhD student** at **Sun Yat-Sen University**, School of Compu
 
 ## Research Interests
 My research lies at the intersection of **artificial intelligence and robotics**, where I explore how generative modeling and reinforcement learning can be unified to create **embodied agents** capable of real-time decision-making in the physical world. Currently, I am particularly focused on **World Models** and RL-based policy optimization within world models.
+
+We introduce <a href="https://poinfra-ai.github.io/"><img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/poinfra-wordmark-serif.png" alt="POInfra" height="20" align="top"></a>, a research framework for policy optimization with generative models. Our work spans pretraining, online policy optimization, and inference-time guidance and planning for robot control and multi-agent decision-making.
+
+Before POInfra, my research centered on <a href="https://ai4sci-optics.github.io/"><img src="https://raw.githubusercontent.com/Guowei-Zou/Guowei-Zou/master/assets/ai4sci-wordmark-serif.png" alt="AI4SCI" height="20" align="top"></a> (AI for Science), where I combined AI with physics-based optical modeling for AR/VR/XR displays.
 
 **Research Areas:** Artificial Intelligence, Embodied AI, World Models, Vision-Language-Action (VLA) Model, and Multi-Agent Systems.
 
