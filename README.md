@@ -38,7 +38,7 @@ Before POInfra, my research centered on <a href="https://ai4sci-optics.github.io
     <td valign="top">
       [November 24, 2026] TeamFlowRL: Online Policy Optimization of Decentralized Flow Policies for Multi-Agent Coordination.<br>
       <strong><a href="https://guowei-zou.github.io/Guowei-Zou/">Guowei Zou</a></strong>*, B. Zhang*, H. Wang, H. Hong, Z. Chen, H. Wu† (*equal contribution, †corresponding author).<br>
-      [<a href="https://teamflowrl.github.io/">Project Page</a>] [<a href="https://arxiv.org/abs/2611.32645">arXiv</a>] [<a href="https://youtu.be/LGSe9EpH0lU">Video</a>] [<a href="https://github.com/teamflowrl/TeamFlowRL">Code</a>] [<a href="https://huggingface.co/teamflowrl/TeamFlowRL">Models</a>]
+      [<a href="https://teamflowrl.github.io/">Project Page</a>] [<a href="https://arxiv.org/abs/2611.32645">arXiv</a>] [<a href="https://youtu.be/LGSe9EpH0lU">Video</a>] [<a href="https://github.com/teamflowrl/TeamFlowRL">Code</a>] [<a href="https://huggingface.co/teamflowrl/TeamFlowRL">Models</a>] [Media Coverage: <a href="https://mp.weixin.qq.com/s/uah_dbPSkJqo7KPa6e7T3Q">机器之心</a> · <a href="https://aiera.com.cn/asi-post.html?id=126983">新智元</a>]
     </td>
   </tr>
   <tr>
